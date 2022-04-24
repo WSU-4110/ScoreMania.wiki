@@ -9,5 +9,5 @@ This is our project called ScoreMania. An app in where you can have trackers for
 [Brian Hohentanner](https://github.com/bhohentanner)<br/>
 [Nader Rahman](https://github.com/nader019)<br/>
 [Philip Kaiser](https://github.com/Phil-Kaiser)<br/>
-[Nick Maassen](https://github.com/NMaass)<br/>
+[Nicholas Maassen](https://github.com/NMaass)<br/>
 
