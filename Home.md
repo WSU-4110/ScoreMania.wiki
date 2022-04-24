@@ -1,8 +1,8 @@
 **Welcome to the ScoreMania wiki!**
 
-This is our project called ScoreMania which is a game score tracker for tabletop games such as Yu-Gi-Oh and Magic the Gathering.
+This is our project called ScoreMania. An app in where you can have trackers for all of your tabletop games in one place, such as Yu-Gi-Oh! and Magic: The Gathering. 
 
-**Contributors:**
+**Contributors:** <br/>
 
 [Omar Alsaed](https://github.com/OmarAlsaed01)<br/>
 [Maruf Sourav](https://github.com/MarufSourav)<br/>
